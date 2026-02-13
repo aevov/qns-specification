@@ -58,7 +58,11 @@ QNS is pending submission to IETF for standardization as part of the Quantum Web
 
 ## License
 
-This specification is released under [CC BY 4.0](LICENSE).
+This specification is released under the **Polyform Non-Commercial License 1.0.0**. 
+
+**Permitted Purposes**: Personal use, research, education, and public service.
+**Restricted Purposes**: Commercial exploitation, corporate products, or for-profit utilization without a Sovereign Grant from Cr8OS Cloud.
+
 
 ## Links (coming soon)
 
