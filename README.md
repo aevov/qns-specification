@@ -52,6 +52,26 @@ Pleaase visit: https://my.quantumcloud.one for updated information.
 
 Available for Chrome, Firefox, Edge, and Brave. Enables transparent `.q` domain resolution.
 
+## Lineage and Seniority
+
+QNS is the Wave 5 naming layer of the Afolabi Unified Framework wave ladder. The
+complete published specification set — QNS Protocol v1.0, QDR Format v1.0, QDP
+Framework, the wave-ladder context document and the repository reference index —
+lives in [quantum-web-standards](https://github.com/aevov/quantum-web-standards).
+This repository is the distribution copy of the QNS protocol specification.
+
+Seniority anchors for the native `.q` naming line are kept in two public places:
+the dated record in [qnc-native](https://github.com/aevov/qnc-native) (dates read
+from the GitHub and Zenodo APIs, with the commands printed) and WAVE-LADDER.md
+section 8 in quantum-web-standards.
+
+Delineation: QNS belongs to the quantum web program — mesh-native naming over
+classical infrastructure with post-quantum cryptography — not to the physical-layer
+quantum internet program. The boundary, criteria table and intersection rules are
+fixed in [quantum-internet/DELINEATION.md](https://github.com/aevov/quantum-internet/blob/main/DELINEATION.md).
+No entanglement-level hardware operation is claimed for QNS. The post-quantum
+signing path for QNS records is specified and graded in qnc-native (private).
+
 ## Standards Track
 
 QNS is pending submission to IETF for standardization as part of the Quantum Web (Web 5) initiative.
