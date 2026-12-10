@@ -61,16 +61,22 @@ lives in [quantum-web-standards](https://github.com/aevov/quantum-web-standards)
 This repository is the distribution copy of the QNS protocol specification.
 
 Seniority anchors for the native `.q` naming line are kept in two public places:
-the dated record in [qnc-native](https://github.com/aevov/qnc-native) (dates read
-from the GitHub and Zenodo APIs, with the commands printed) and WAVE-LADDER.md
-section 8 in quantum-web-standards.
+the dated record in [quantum-lattice-cryptography](https://github.com/aevov/quantum-lattice-cryptography)
+(dates read from the GitHub and Zenodo APIs, with the commands printed) and
+WAVE-LADDER.md section 8 in quantum-web-standards. That repository was named
+`qnc-native` until 2026-12-10, and `https://github.com/aevov/qnc-native` answers
+301 to it; the Cargo package inside is still `qnc-native`.
 
 Delineation: QNS belongs to the quantum web program — mesh-native naming over
 classical infrastructure with post-quantum cryptography — not to the physical-layer
 quantum internet program. The boundary, criteria table and intersection rules are
 fixed in [quantum-internet/DELINEATION.md](https://github.com/aevov/quantum-internet/blob/main/DELINEATION.md).
 No entanglement-level hardware operation is claimed for QNS. The post-quantum
-signing path for QNS records is specified and graded in qnc-native (private).
+signing path for QNS records is specified and graded in
+[quantum-lattice-cryptography](https://github.com/aevov/quantum-lattice-cryptography):
+15 test rows over the binding rule and a 5-mutant sweep of them, both run from a
+clone of that repository. It is public to read and reading it is not a licence
+grant -- its `LICENSE` is proprietary and its crate is not published to crates.io.
 
 ## Standards Track
 
