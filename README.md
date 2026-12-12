@@ -90,6 +90,25 @@ derivation: the position, then the conditions, then this specification.
 
 QNS is pending submission to IETF for standardization as part of the Quantum Web (Web 5) initiative.
 
+## Published pages
+
+The protocol document this repository distributes is rendered as pages at
+[spaces/wpwakanda/qns](https://huggingface.co/spaces/wpwakanda/qns), served from
+https://wpwakanda-qns.static.hf.space: an index of what the specification defines and which layer it belongs
+to, a records page for the QDR signing rule, and a seniority page with the dated anchors. The sibling records
+for the rest of the stack are [spaces/wpwakanda/quantum-web](https://huggingface.co/spaces/wpwakanda/quantum-web)
+and [spaces/wpwakanda/quantum-internet](https://huggingface.co/spaces/wpwakanda/quantum-internet); the estate
+index is [spaces/wpwakanda/aevov-site](https://huggingface.co/spaces/wpwakanda/aevov-site).
+
+The index and seniority pages restate the documents in this repository. The signing rule on the records page
+is specified and graded in
+[aevov/quantum-lattice-cryptography](https://github.com/aevov/quantum-lattice-cryptography). The pages add no
+claim. The derivation order the estate records is the position in
+[aevov/philosophy-of-intelligence](https://github.com/aevov/philosophy-of-intelligence), whose attribution
+record names Ifá cosmology as the root, then the condition set in
+[aevov/physics-of-intelligence](https://github.com/aevov/physics-of-intelligence) that formalises it, then the
+records these pages render.
+
 ## License
 
 This specification is released under the **Polyform Non-Commercial License 1.0.0**. 
