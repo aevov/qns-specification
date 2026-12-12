@@ -78,6 +78,14 @@ signing path for QNS records is specified and graded in
 clone of that repository. It is public to read and reading it is not a licence
 grant -- its `LICENSE` is proprietary and its crate is not published to crates.io.
 
+The wave ladder those anchors sit on formalises a position stated as seven papers in
+[aevov/philosophy-of-intelligence](https://github.com/aevov/philosophy-of-intelligence), whose attribution record
+names Ifá cosmology as the root; the same papers are pages at
+[spaces/wpwakanda/philosophy-of-intelligence](https://huggingface.co/spaces/wpwakanda/philosophy-of-intelligence).
+The condition set that turns the position into a checkable claim is
+[aevov/physics-of-intelligence](https://github.com/aevov/physics-of-intelligence). The order is the direction of
+derivation: the position, then the conditions, then this specification.
+
 ## Standards Track
 
 QNS is pending submission to IETF for standardization as part of the Quantum Web (Web 5) initiative.
