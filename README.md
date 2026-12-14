@@ -86,6 +86,27 @@ The condition set that turns the position into a checkable claim is
 [aevov/physics-of-intelligence](https://github.com/aevov/physics-of-intelligence). The order is the direction of
 derivation: the position, then the conditions, then this specification.
 
+Above those records sits the estate's platform designation, published as
+[aevov/opensi](https://github.com/aevov/opensi) and directed on 14 December 2026. Its
+[DESIGNATION.md](https://github.com/aevov/opensi/blob/ec442ce2111a04d607ee997af6a224718d6d098e/DESIGNATION.md) is
+read at commit `ec442ce2111a04d607ee997af6a224718d6d098e` as 3,901 bytes hashing to sha256
+`8c131ce544d0ce36a6770ad023556a11e17b3d652fba2472f3130a9f7d55f421`, and the copy served from
+`raw.githubusercontent.com/aevov/opensi/main/DESIGNATION.md` read the same bytes and the same digest on
+2026-12-14. The same record is pages at
+[spaces/wpwakanda/opensi](https://huggingface.co/spaces/wpwakanda/opensi), served as
+[index.html](https://wpwakanda-opensi.static.hf.space/index.html) and
+[conditions.html](https://wpwakanda-opensi.static.hf.space/conditions.html). This repository is the naming layer,
+which makes this the naming layer the designation's route runs through: the name's forms under this specification are
+`opensi.q` and `opensi.quantum`, whose register and resolve calls are the two endpoints in the Quick Start above, and a
+conventional browser does not resolve either one without the extension named at `README.md:53`. The native
+browser that would remove that requirement is a roadmap row in `SPECIFICATION.md:1107`, not a shipped path. The
+estate holds none of the conventional labels for the name. Of the seven `opensi` labels under conventional
+top-level names read on 2026-12-14 — `.com`, `.io`, `.ai`, `.net`, `.org`, `.dev`, `.app` — all seven
+answer at registrations this estate does not hold, which is the read published with its date and its control asks
+in that record's NAME-INVENTORY.md. The designation asserts a definition and not an exclusion: it prints a status
+on every row of the condition set it routes to, and it states that general, commercial and political use of the
+words "open" and "SI" by others is not contested.
+
 ## Standards Track
 
 QNS is pending submission to IETF for standardization as part of the Quantum Web (Web 5) initiative.
