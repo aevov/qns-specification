@@ -88,9 +88,9 @@ derivation: the position, then the conditions, then this specification.
 
 Above those records sits the estate's platform designation, published as
 [aevov/opensi](https://github.com/aevov/opensi) and directed on 14 December 2026. Its
-[DESIGNATION.md](https://github.com/aevov/opensi/blob/ec442ce2111a04d607ee997af6a224718d6d098e/DESIGNATION.md) is
-read at commit `ec442ce2111a04d607ee997af6a224718d6d098e` as 3,901 bytes hashing to sha256
-`8c131ce544d0ce36a6770ad023556a11e17b3d652fba2472f3130a9f7d55f421`, and the copy served from
+[DESIGNATION.md](https://github.com/aevov/opensi/blob/eae45ce2b75a46f43a33ccff64ab970f6dd1e1d0/DESIGNATION.md) is
+read at commit `eae45ce2b75a46f43a33ccff64ab970f6dd1e1d0` as 8,681 bytes hashing to sha256
+`4729526054c47d4c81049bf98a242c8a1951a60fdf3ca863ce7be3954190a7d7`, and the copy served from
 `raw.githubusercontent.com/aevov/opensi/main/DESIGNATION.md` read the same bytes and the same digest on
 2026-12-14. The same record is pages at
 [spaces/wpwakanda/opensi](https://huggingface.co/spaces/wpwakanda/opensi), served as
