@@ -67,11 +67,18 @@ WAVE-LADDER.md section 8 in quantum-web-standards. That repository was named
 `qnc-native` until 2026-12-10, and `https://github.com/aevov/qnc-native` answers
 301 to it; the Cargo package inside is still `qnc-native`.
 
-Delineation: QNS belongs to the quantum web program — mesh-native naming over
-classical infrastructure with post-quantum cryptography — not to the physical-layer
-quantum internet program. The boundary, criteria table and intersection rules are
+Delineation: QNS is the naming layer of the quantum web program — mesh-native
+`.q` resolution over the AFT-Q phase-locked orbital mesh, secured by post-quantum
+signatures — and it is a distinct layer from the physical-layer quantum internet
+program, whose channels it is written to ride. Both layers are one architecture.
+The boundary, criteria table and intersection rules are
 fixed in [quantum-internet/DELINEATION.md](https://github.com/aevov/quantum-internet/blob/main/DELINEATION.md).
-No entanglement-level hardware operation is claimed for QNS. The post-quantum
+QNS carries the estate's quantum-native architecture at the application layer: the
+mirror relation of Quantum Mirror Theory (Zenodo `10.5281/zenodo.18407686`) on the
+base-20 qudit carrier H₂₀ = ℂ²⁰, the coupling law of Resonance Physics (Zenodo
+`10.5281/zenodo.18913463`), and the AFT compression engines. Entanglement
+distribution is the infrastructure layer's function, named in that delineation.
+The post-quantum
 signing path for QNS records is specified and graded in
 [quantum-lattice-cryptography](https://github.com/aevov/quantum-lattice-cryptography):
 15 test rows over the binding rule and a 5-mutant sweep of them, both run from a
